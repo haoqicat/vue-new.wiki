@@ -8,33 +8,35 @@ https://github.com/vuejs/vue-cli
 
 相比于 create-react-app 的单一化配置，vue-cli 的这种有默认官方配置可以选择，同时可以非常方便的定制自己的开发环境模板的能力，让人眼前一亮。
 
-
-### 创建 Github 项目
-
-github.com/happypeter/demo-haoqi 添加一个  vuex-hello 文件夹。
-
-本课程所有代码都在：https://github.com/happypeter/demo-haoqi/vuex-hello
-
 ### 基本环境代码
 
+```
+vue-init webpack vue-new
+```
 
-```
-vue-init webpack vuex-hello-demo
-```
+vue-cli 能够创建的脚手架类型有多种，其中一种比较强大的名字叫 webpack ，所以运行 vue-init webpack 后面跟上项目名 vue-new ，就可以创建一个项目脚手架程序。
 
 提示选择的各项：
 
-- 使用 vue-router
-- 采用 [Standard 代码规范](https://standardjs.com/)，因为我不想敲分号
-- 测试相关的都选 No
-- 其他保留默认
+- 第一项问是否要把 vue-new 作为项目名称，直接回车，表示同意。
+- 第二项询问项目描述，回车，保留默认值。
+- 第三项，询问作者，回车，使用默认值
+- 第四项，编译工具。直接回车，选择 runtime 也就是运行时，和 compiler 也就是编译器。
+- 第五项，vue-router ，也就是路由器，回答 n ，回车，先不安装
+- 第六项，是否使用 ESLint 进行代码检查，选择 n ，避免新手看到过多的报错信息
+- 第七项，单元测试，回答 n 。
+- 第八项，e2e 测试，回答 n 。
+- 第九项，直接回车，选择 npm 作为装包工具。
 
-注：非常喜欢 vue-cli 环境对代码规范的强制执行，规范有误，直接就是项目根本起不来。
+然后就创建好了 vue-new 这个项目。
+
+下面运行这个项目
 
 ```
-cd vuex-hello-demo
-npm i
+cd vuex-new
 npm run dev
 ```
 
-这样就可以启动项目开发环境了。
+进行项目，npm run dev 的意思是，在开发环境下运行项目，dev 是开发环境的意思。
+
+浏览器中，访问 localhost:8000 ，可以看到一个页面运行起来了。
