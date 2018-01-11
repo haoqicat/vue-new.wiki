@@ -4,11 +4,17 @@
 
 ### Vue-cli
 
-https://github.com/vuejs/vue-cli
+首先参考 [Vue-cli])(https://github.com/vuejs/vue-cli) 的官网，来搭建脚手架。先来安装 vue-cli 。
+
+```
+npm i -g vue-cli
+```
 
 相比于 create-react-app 的单一化配置，vue-cli 的这种有默认官方配置可以选择，同时可以非常方便的定制自己的开发环境模板的能力，让人眼前一亮。
 
 ### 基本环境代码
+
+vue-cli 装好之后，系统上就有了 vue-init 这个命令。
 
 ```
 vue-init webpack vue-new
