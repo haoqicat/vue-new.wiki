@@ -187,3 +187,93 @@ App.vue
 
 
 那么全局的 css 写到哪里呢？参考 [官方的 vue-hackernews](https://github.com/vuejs/vue-hackernews-2.0/blob/master/src/App.vue)，写到 App.vue 文件中。
+
+
+### 完善样式
+
+Post.js
+
+```js
+<template>
+  <div class="post">
+    <div class="upper">
+      <PostBody />
+    </div>
+    <div class="bottom">
+      <CommentBox />
+    </div>
+  </div>
+</template>
+
+<style scoped>
+  .post {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+  }
+  .upper {
+    display: flex;
+    min-height: 40vh;
+    background-color: #00bcd4;
+  }
+  .bottom {
+    display: flex;
+    flex-grow: 1;
+    background-color: rgba(240, 240, 240, .5);
+  }
+</style>
+```
+
+class 名为 post 的 div 包裹两兄弟 upper 和 bottom ，两兄弟中分别放 PostBody 和 CommentBox 。
+
+style 标签中写样式。
+
+post 设置为 display flex 同时内容垂直排列。高度沾满整个可见区域。
+
+upper 设置 display: flex ，是为了防止 margin 重叠等各种问题，暂时没作用。最小高度40vh ，在给一个蓝色作为背景。
+
+bottom 这个大块的作用也是提供背景色，flex-grow: 1 ，保证了，它能占据页面上 upper 剩下的所有高度。
+
+CommentBox.js
+
+```
+<template>
+  <div class="comment-box">
+    CommentBox
+  </div>
+</template>
+
+<style scoped>
+  .comment-box {
+    background-color: #fff;
+    width: 400px;
+    min-height: 30vh;
+    margin: 20px auto;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.5);
+  }
+</style>
+```
+CommentBox.js 中，添加 class 名为 comment-box 的 div ，下面，在 script 标签内，选中这个 class 名。背景色设置成摆设，宽度400，最小高度30vh ，居中，给一个好看的阴影效果。
+
+
+PostBody.js
+
+```js
+<template>
+  <div class="post-body">
+    hhh
+  </div>
+</template>
+
+<style scoped>
+  .post-body {
+    background-color: #fff;
+    width: 400px;
+    min-height: 30vh;
+    margin: 20px auto;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.5);
+  }
+</style>
+```
+
+和 CommentBox 中完全一样的思路，也做出一个大白纸片的效果。
