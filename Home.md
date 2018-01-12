@@ -7,3 +7,4 @@ vue 的官网：https://cn.vuejs.org/index.html
 - [传递属性](5-props)
 - [vue-router](6-router)
 - [动态路由](7-params)
+- [数据搬家到 vuex](8-store)
