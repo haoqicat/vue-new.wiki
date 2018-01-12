@@ -1,3 +1,6 @@
+👍 
+
+
 https://github.com/happypeter/demo-haoqi/blob/master/vuex-hello/src/store/index.js
 
 /Users/peter/Desktop/dj-stuff/vue-thigns/vue-video
