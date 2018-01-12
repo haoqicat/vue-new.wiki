@@ -83,22 +83,31 @@ App.vue
 
 ### 去掉路由中的 hash
 
+vue-router 默认采用哈希路由，所以链接中会默认有哈希符。
+
+router.js
+
 ```
 mode: 'history',
 ```
 
+router.js 的路由配置对象中，添加 mode history ，就会调用浏览器底层的 history 接口，来让单页面应用看上去有多个页面的效果。
+
+浏览器中，可以使用不带哈希符的链接了。
+
 ### 使用链接
 
+Home.vue
+
 ```
-<router-link to="/post/888">Post</router-link>
+<template>
+  <div class="home">
+    <h1>Home</h1>
+    <router-link to="post">Post</router-link>
+  </div>
+</template>
 ```
 
-### 读取链接参数
+Home 组件中，添加 router-link 进来 to 属性中，写链接路径。
 
-会涉及到前面讲的动态属性。
-
-commit: router
-
-### 视频
-
-http://digicity-1253322599.costj.myqcloud.com/router.mp4
+浏览器中，点一下 Post 链接，发现可以实现无刷新跳转。
