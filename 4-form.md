@@ -155,3 +155,7 @@ CommentBox.vue
 到 comment-form 紧贴 comment-box 的边缘不好看，所以给 comment-box 加20像素的 padding 。
 
 comment-form 内部，想要达成一个 button 顶到最右侧，input 占据所有剩余空间的效果，所以使用 flexbox 技巧，让 input 的 flex-grow 等于1即可。
+
+再来添加一些 css 做一下样式美化。
+
+浏览器中，看到样式舒服一些了。
