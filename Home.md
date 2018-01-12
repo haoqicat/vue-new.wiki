@@ -5,3 +5,4 @@ vue 的官网：https://cn.vuejs.org/index.html
 - [组件内使用 state](3-state)
 - [提交评论](4-form)
 - [传递属性](5-props)
+- [vue-router](6-router)
