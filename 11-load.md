@@ -38,10 +38,29 @@ Action 类似于 mutation，不同在于：
 }
 ```
 
-可见，action 最核心的功能之一就是来触发 mutation 。
+
+modules/comment.js 写成下面这样
+
+```js
+const actions = {
+  addComment ({ commit }, { comment }) {
+    commit('addComment', comment)
+  }
+}
+
+export default {
+  state,
+  mutations,
+  actions
+}
+```
+
+CommentBox.vue
+
+```js
+        this.$store.dispatch({ type: 'addComment', comment })
+```
+
+触发 action 就不用 commit 了，而是用 dispatch 。
 
 但是上面的 comments 数据从哪里来呢？答案就是 actions 之中可以直接写异步请求语句来从 json-sever 中获取到 comments 。
-
-### 视频
-
-http://digicity-1253322599.costj.myqcloud.com/load.mp4
