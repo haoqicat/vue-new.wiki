@@ -10,7 +10,7 @@ vue 的官网：https://cn.vuejs.org/index.html
 - [数据搬家到 vuex](8-store)
 - [用 mutation 修改 store 中的数据](./9-mutation)
 - [添加 action](./10-action)
-- [用 Json-server 搭建 API 服务器](./11-api)
+- [从服务器加载数据](./11-api)
 - [添加文章数据](./12-post)
 - [v-if 解决加载时错误](./13-if)
 - [数据关联](./14-relation)
