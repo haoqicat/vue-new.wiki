@@ -12,5 +12,5 @@ vue 的官网：https://cn.vuejs.org/index.html
 - [添加 action](./10-action)
 - [从服务器加载数据](./11-api)
 - [发送评论](./12-post)
-- [v-if 解决加载时错误](./13-if)
-- [数据关联](./14-relation)
+- [添加文章数据](./13-add-posts)
+- [v-if 解决加载时错误](./14-if)
