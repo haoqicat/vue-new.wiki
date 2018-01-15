@@ -2,8 +2,6 @@
 
 参考：https://vuex.vuejs.org/zh-cn/actions.html
 
-
-
 modules/comment.js 写成下面这样
 
 ```js

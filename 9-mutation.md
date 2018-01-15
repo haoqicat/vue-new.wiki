@@ -40,7 +40,7 @@ CommentBox.vue
 
 PostBody.vue
 
-```js
+```html
 <template>
   <div class="post-body">
     <div class="comment-count">
