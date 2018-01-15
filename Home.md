@@ -11,6 +11,6 @@ vue 的官网：https://cn.vuejs.org/index.html
 - [用 mutation 修改 store 中的数据](./9-mutation)
 - [添加 action](./10-action)
 - [从服务器加载数据](./11-api)
-- [添加文章数据](./12-post)
+- [发送评论](./12-post)
 - [v-if 解决加载时错误](./13-if)
 - [数据关联](./14-relation)
