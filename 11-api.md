@@ -62,11 +62,11 @@ App.vue
   }
 ```
 
+App.vue 中添加生命周期函数 created ，当 App 组件加载的时候，自动发出一个 action 叫做 loadComments 。
 
 modules/comments.js
 
 ```js
-@@ -1,26 +1,31 @@
 import axios from 'axios'
 
 const state = {
@@ -92,3 +92,13 @@ const actions = {
   }
 }
 ```
+
+modules/comments.js 文件中，导入 axios 。来实现一个名为 loadComments 的 action 。把 API 链接存放到 uri 常量中，使用 axios 发 get 请求到 API ，返回的数据 res.data 中就可以拿到评论对象了。
+
+但是 action 自己是不被允许修改 state 的，所以 commit 也就是执行一个同名的 mutation ，把 comments 发送给 mutation 。
+
+到 mutations 对象中来新建一个 mutation 叫做 loadComments 。里面的任务很简介，就是用网络请求得到的 comments 数组，填充 state.all 。
+
+state.all 本来的数据就可以删除了，保留 all 为空数组。
+
+浏览器中，可以看到评论依然能够正确显示，表示加载 API 数据的操作成功了。
