@@ -9,7 +9,7 @@
 Post.vue
 
 ```
-<PostBody title="Git 技巧"></PostBody>
+<PostBody title="Git 技巧" />
 ```
 
 PostBody
@@ -20,7 +20,7 @@ PostBody
 </template>
 
 <script>
-  props: ['title'],
+  props: ['title']
 </script>
 ```
 
@@ -32,7 +32,7 @@ PostBody
 
 这样，我们就需要用到 v-bind 指令了。
 
-PostBody.vue
+Post.vue
 
 ```html
 <template>

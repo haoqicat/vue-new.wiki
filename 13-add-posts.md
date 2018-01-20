@@ -1,7 +1,27 @@
 # 添加文章数据
 
+把文章数据添加进来。
 
 ### 读 API 数据
+
+db.json
+
+```js
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Git 技巧"
+    },
+    {
+      "id": "2",
+      "title": "React 技巧"
+    }
+  ]
+}
+```
+
+db.json 中，添加 posts 数据进来。
 
 App.vue
 
@@ -12,7 +32,6 @@ App.vue
 ```
 
 发出加载所有文章的 action 。
-
 
 modules/post.js
 
@@ -102,6 +121,8 @@ Home.vue 里面拿一下 store 的数据。
 
 ### 显示列表
 
+Home.vue
+
 ```html
     <ul>
       <li :key="post.id" v-for="post in posts">
@@ -110,9 +131,9 @@ Home.vue 里面拿一下 store 的数据。
     </ul>
 ```
 
+posts 属性来显示成一个列表，取 post 的 id 为 key ，拿到每一个 post ，link 中的属性 to 前面一定要有冒号，这样双引号中的内容才会被当成语句来运算，而不是被当成一个字符串。
 
 浏览器中，可以看到一个文章列表了。点开每一项都能看到文章页面。
-
 
 ### 显示文章标题
 
@@ -133,6 +154,14 @@ PostBody.vue
       }
     }
 </script>
+
+<style>
+  h1 {
+    text-align: center;
+  }
+</style>
 ```
 
-显示一篇文章的标题。
+显示一篇文章的标题。文章数据 post 通过计算属性，从所有文章数组中通过 find 方式来拿到。添加 h1 文字居中。
+
+浏览器中，可以看到文章标题显示出来了。

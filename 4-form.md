@@ -1,6 +1,6 @@
 # 提交评论
 
-来完成表单提交评论的功能。
+来完成提交评论的功能。
 
  ### 事件处理
 
@@ -34,7 +34,10 @@ CommentBox.vue
 
 先来看看 v-model 怎么使用。
 
-```js
+
+CommentBox.vue
+
+```html
 <template>
   <div class="comment-box">
     <input v-model="message" placeholder="请填写评论" />
@@ -56,16 +59,6 @@ CommentBox.vue
     }
   }
 </script>
-
-<style scoped>
-  .comment-box {
-    background-color: #fff;
-    width: 400px;
-    min-height: 30vh;
-    margin: 20px auto;
-    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.5);
-  }
-</style>
 ```
 
 v- 的作用是提示编译环境这不是一个 html 的原生属性，而是一个 vue 指令。model 的意思是数据模型，在这里我们简单理解为数据就行。
@@ -86,7 +79,7 @@ v- 的作用是提示编译环境这不是一个 html 的原生属性，而是�
 
 CommentBox.vue
 
-```
+```js
         let comment = {
           id: (this.comments.length + 1).toString(),
           body: this.message
@@ -106,7 +99,7 @@ Vue 在各种场合会绕开不变性原则，这个对新手来讲可以容易�
 
 Comment.vue
 
-```
+```js
    computed: {
       reversedComments: function () { return this.comments.slice().reverse() }
     },
@@ -138,6 +131,7 @@ CommentBox.vue
   
   .comment-form {
     display: flex;
+    margin-bottom: 20px;
   }
 
   .comment-form input {
@@ -156,6 +150,16 @@ CommentBox.vue
 
 comment-form 内部，想要达成一个 button 顶到最右侧，input 占据所有剩余空间的效果，所以使用 flexbox 技巧，让 input 的 flex-grow 等于1即可。
 
-再来添加一些 css 做一下样式美化。
+App.vue
+
+```html
+<style>
+  * {
+    box-sizing: border-box;
+  }
+</style>
+```
+
+App.vue 中再来添加 box-sizing 设置，保证元素添加了 padding 后，自己不会变胖。
 
 浏览器中，看到样式舒服一些了。

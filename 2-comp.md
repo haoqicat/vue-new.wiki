@@ -14,7 +14,7 @@
 
 可以看到 App 中内容不少，关键是导入了另外一个组件 HelloWorld 。
 
-App.js
+[App.vue](https://github.com/haoqicat/vuex-hello-v2/commit/3a35e6284b32ddfef51f4d283c7c073d16e91e4b#diff-ea994a51b0d9884f4fc046eca11a5c99)
 
 ```js
 <template>
@@ -36,9 +36,7 @@ rm -rf components assets
 
 下面来把 HelloWorld 字符串，独立抽出成一个组件来使用。
 
-
-
-components/HelloWorld.vue
+[HelloWorld.vue](https://github.com/haoqicat/vuex-hello-v2/commit/892225fed0627366f63638751e7120545d6377b3#diff-4736853c62ba81ab6486ff1f0c13eada)
 
 
 ```js
@@ -53,7 +51,10 @@ components/HelloWorld.vue
 </script>
 ```
 
-要显示的内容 Hello 放到 template 标签下。现在还缺少组件名，所以到 script 标签下，export default 导出一个对象，里面 name 属性就用来指定组件名，这里给一个字符串， HelloWorld ，这个就是当前组件名了。
+要显示的内容 Hello 放到 template 标签下。现在还缺少组件名，所以到 script 标签下，export default 导出一个对象，里面 name 属性就用来指定组件名，这里给一个字符串 HelloWorld ，这个就是当前组件名了。
+
+
+[App.vue](https://github.com/haoqicat/vuex-hello-v2/commit/892225fed0627366f63638751e7120545d6377b3#diff-ea994a51b0d9884f4fc046eca11a5c99)
 
 ```js
 <template>
@@ -82,8 +83,7 @@ components/HelloWorld.vue
 
 把 HelloWorld.vue 改名为 Post.vue ，用来显示一篇文章。
 
-
-App.vue
+[App.vue](https://github.com/haoqicat/vuex-hello-v2/commit/ad92fc35c427dce6bce3e78130b1495e2a2692ee#diff-ea994a51b0d9884f4fc046eca11a5c99)
 
 ```js
 <template>
@@ -101,14 +101,14 @@ export default {
     Post
   }
 }
+</script>
 ```
 
 到 App.vue 中，把各个 HelloWorld 的地方，都改成 Post 。
 
-Post.vue
+[Post.vue](https://github.com/haoqicat/vuex-hello-v2/commit/ad92fc35c427dce6bce3e78130b1495e2a2692ee#diff-f1a6107427a67b328a6ae8e35eb61b86)
 
 ```js
-@@ -0,0 +1,19 @@
 <template>
   <div>
     <PostBody />
@@ -130,7 +130,9 @@ Post.vue
 </script>
 ```
 
-PostBody.vue
+Post.vue 中，使用两个组件 PostBody 和 CommentBox ，下面 script 标签内，导入这两个组件，并且声明这两个组件。
+
+[PostBody.vue](https://github.com/haoqicat/vuex-hello-v2/commit/ad92fc35c427dce6bce3e78130b1495e2a2692ee#diff-2ad1eda28c5d1ad16c0678963fde344b)
 
 ```js
 <template>
@@ -144,7 +146,10 @@ PostBody.vue
 </script>
 ```
 
-CommentBox.vue
+创建 PostBody.vue，里面写一个字符串。
+
+
+[CommentBox.vue](https://github.com/haoqicat/vuex-hello-v2/commit/ad92fc35c427dce6bce3e78130b1495e2a2692ee#diff-973b8a21f7787152d40923e7df42e001)
 
 ```js
 <template>
@@ -158,12 +163,21 @@ CommentBox.vue
 </script>
 ```
 
+添加 CommentBox.vue ，里面也是一个字符串。
+
+浏览器中，可以看到 PostBody 和 CommentBox 两个字符串。
+
 ### 调整 CSS
 
-
-Post.vue
+[Post.vue]
 
 ```html
+<template>
+  <div class="post">
+    ...
+  </div>
+</template>
+
 <style scoped>
   .post {
     background-color: #00bcd4;
@@ -174,14 +188,13 @@ Post.vue
 每一个 vue 组件中的 `<style>` 都可以加上 `scoped` 修饰符，这样，保证了本文件的 css 不会影响其他文件。这个非常符合我自己的使用习惯，也很可惜 create-react-app 中默认就没有这个功能。
 
 
-App.vue
+[App.vue]()
 
 ```
 <style>
   body {
     margin: 0;
   }
-  
 </style>
 ```
 
@@ -236,7 +249,7 @@ bottom 这个大块的作用也是提供背景色，flex-grow: 1 ，保证了，
 
 CommentBox.js
 
-```
+```html
 <template>
   <div class="comment-box">
     CommentBox

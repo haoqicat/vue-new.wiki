@@ -25,13 +25,12 @@ CommentBox.vue
 
 到 CommentBox.vue 中，如果有一个 state 叫 comment ，就可以用双大括号的语法来使用它。
 
-到 script 标签内，添加 data 这个属性，vue 组件中把 state ，通常就叫 data 了。后面注意，不能直接写一个对象，而[要写一个函数](https://cn.vuejs.org/v2/guide/components.html#data-%E5%BF%85%E9%A1%BB%E6%98%AF%E5%87%BD%E6%95%B0)，让他的返回值是一个对象，对象中可以写 state 变量了，我们这里需要的是 comment ，值是 'my comment' 字符串。
+到 script 标签内，添加 data 这个属性，vue 组件中把 state ，通常就叫 data 。后面注意，不能直接写一个对象，而[要写一个函数](https://cn.vuejs.org/v2/guide/components.html#data-%E5%BF%85%E9%A1%BB%E6%98%AF%E5%87%BD%E6%95%B0)，让他的返回值是一个对象，对象中可以写 state 变量了，我们这里需要的是 comment ，值是 'my comment' 字符串。
 
 浏览器中，可以看到 state 显示到了页面上。
 
 
 ### 显示一个评论列表
-
 
 CommentBox.vue
 
@@ -68,7 +67,7 @@ CommentBox 中，
 
 
 ```js
-  <div v-bind:key="comment.id" v-for="comment in comments">
+  <div :key="comment.id" v-for="comment in comments">
     {{ comment.body }}
   </div>
 
@@ -86,7 +85,7 @@ CommentBox 中，
 
 CommentBox.vue 中，把 comments 数据改一下，添加 id 进来，把评论主体内容保存为 body 属性的值。
 
-到模板中，添加 v-bind 即可。
+到模板中，添加 v-bind:key 或者直接简写为 `:key` 即可。
 
 ### 逆序显示评论
 
@@ -96,13 +95,13 @@ CommentBox.vue
 
 ```js
 <template>
-    <div v-bind:key="comment.id" v-for="comment in reversedComments">
+    <div :key="comment.id" v-for="comment in reversedComments">
 </template>
 
 <script>
   export default {
     computed: {
-      reversedComments: function () { return this.comments.reverse() }
+      reversedComments() { return this.comments.reverse() }
     }
   }
 </script>

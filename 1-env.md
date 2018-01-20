@@ -17,14 +17,14 @@ npm i -g vue-cli
 vue-cli 装好之后，系统上就有了 vue-init 这个命令。
 
 ```
-vue-init webpack vue-new
+vue-init webpack vuex-hello-v2
 ```
 
-vue-cli 能够创建的脚手架类型有多种，其中一种比较强大的名字叫 webpack ，所以运行 vue-init webpack 后面跟上项目名 vue-new ，就可以创建一个项目脚手架程序。
+vue-cli 能够创建的脚手架类型有多种，其中一种比较强大的名字叫 webpack ，所以运行 vue-init webpack 后面跟上项目名 vuex-hello-v2 ，就可以创建一个项目脚手架程序。
 
 提示选择的各项：
 
-- 第一项问是否要把 vue-new 作为项目名称，直接回车，表示同意。
+- 第一项问是否要把 vuex-hello-v2 作为项目名称，直接回车，表示同意。
 - 第二项询问项目描述，回车，保留默认值。
 - 第三项，询问作者，回车，使用默认值
 - 第四项，编译工具。直接回车，选择 runtime 也就是运行时，和 compiler 也就是编译器。
@@ -39,7 +39,6 @@ vue-cli 能够创建的脚手架类型有多种，其中一种比较强大的名
 下面运行这个项目
 
 ```
-cd vuex-new
 npm run dev
 ```
 

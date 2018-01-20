@@ -1,13 +1,13 @@
 # 动态路由
 
-所谓动态路由，就是路径中有动态的部分，这部分就是作为参数来使用。
+所谓动态路由，就是路径中有动态参数。
 
 
 ### 添加动态路由
 
 Home.vue
 
-```
+```html
 <template>
     <router-link to="post/123">Post123</router-link>
 </template>
@@ -17,7 +17,7 @@ Home 组件中，把链接路径后面加上 123 。默认这个链接是无法�
 
 router.js
 
-```html
+```js
 {
   path: '/post/:id',
   component: Post

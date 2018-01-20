@@ -2,40 +2,33 @@
 
 评论应该从属于特定一篇文章。
 
+### 添加底层数据
+
 db.json
 
 ```json
 {
-  "posts": [
-    {
-      "id": "123",
-      "title": "Git 技巧"
-    },
-    {
-      "id": "234",
-      "title": "React 技巧"
-    }
-  ],
   "comments": [
     {
       "id": "1",
       "body": "评论1",
-      "post": "123"
+      "post": "1"
     },
     {
       "id": "2",
       "body": "评论2",
-      "post": "123"
+      "post": "1"
     },
     {
       "body": "hello",
       "id": "HJPNS0cNf",
-      "post": "234"
+      "post": "2"
     }
   ]
 }
 ```
 
+每个 comment 都添加 post 属性，值是所在文章的 id 。
 
 CommentBox.vue
 
@@ -64,8 +57,6 @@ CommentBox.vue
           body: this.message,
           post: this.postId
         }
-        this.$store.dispatch({ type: 'addComment', comment })
-        this.message = ''
       }
 ```
 

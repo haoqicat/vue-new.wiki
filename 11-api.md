@@ -8,12 +8,6 @@ npm i -g json-server
 
 全局安装 json-server 。
 
-
-
-atom db.json
-json-server --watch db.json -p 3008
-
-
 /api/db.json
 
 ```json
@@ -31,10 +25,7 @@ json-server --watch db.json -p 3008
 }
 ```
 
-Json 的一大特点就是属性名都用双引号包裹，属性值基本上也都用双引号，不要用单引号。
-
-### 启动 api 服务器
-
+项目顶级位置创建 api 文件夹，里面添加 db.json 文件。Json 的一大特点就是属性名都用双引号包裹，属性值基本上也都用双引号，不要用单引号。
 
 ```
 cd api/
@@ -44,7 +35,6 @@ json-server --watch db.json -p 3008
 进入 db.json 所在的文件夹，启动 json-server ，--watch 之后跟 db.json 文件名，然后 -p 之后跟端口号，这里使用3008做端口号。
 
 浏览器中，访问 localhost:3008/comments 能够显示评论数组，访问 localhost:3008/comments/1 能够显示 id 为 1 的评论对象。这样表示 api server 就搭建好了。
-
 
 ### 加载 api 数据
 
@@ -82,13 +72,12 @@ const mutations = {
 const actions = {
   loadComments({ commit }) {
     const uri = 'http://localhost:3008/comments'
-    axios.get(uri)
-      .then(
-        res => {
-          let comments = res.data
-          commit('loadComments', comments)
-        }
-      )
+    axios.get(uri).then(
+      res => {
+        let comments = res.data
+        commit('loadComments', comments)
+      }
+    )
   }
 }
 ```

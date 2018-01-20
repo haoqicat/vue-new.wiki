@@ -1,12 +1,14 @@
 # 使用 vue-router 
 
-参考：https://router.vuejs.org/zh-cn/
+参考[vue-router](https://router.vuejs.org/zh-cn/) 官方文档来做即可。
 
 ### 安装
 
 ```
 npm i vue-router
 ```
+
+安装 vue-router 这个包。
 
 src/router.js
 
@@ -87,7 +89,7 @@ vue-router 默认采用哈希路由，所以链接中会默认有哈希符。
 
 router.js
 
-```
+```js
 mode: 'history',
 ```
 
@@ -99,7 +101,7 @@ router.js 的路由配置对象中，添加 mode history ，就会调用浏览�
 
 Home.vue
 
-```
+```html
 <template>
   <div class="home">
     <h1>Home</h1>

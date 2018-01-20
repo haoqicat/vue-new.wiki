@@ -7,11 +7,10 @@
 CommentBox.vue
 
 ```js
-        this.$store.dispatch({ type: 'addComment', comment })
+    this.$store.dispatch({ type: 'addComment', comment })
 ```
 
 触发 action 就不用 commit 了，而是用 dispatch 。发出一个对象，类型为 `addComment` ，负载数据是 comment 。
-
 
 modules/comment.js
 
@@ -33,4 +32,4 @@ export default {
 
 执行 `commit` 触发 `addComment` 这个 mutation ，同时把 comment 对象作为第二个参数传递过去。
 
-浏览器中，发评论功能一样工作良好。但是问题来了？action 有什么作用呢？mutation 必须是一个同步函数，里面不能发网络请求，所以 action 中通常用来执行网络请求等异步操作。
+浏览器中，发评论功能一样工作良好。但是问题来了，action 有什么作用呢？官网上有说明，mutation 必须是一个同步函数，里面不能发网络请求，所以 action 中通常用来执行网络请求等异步操作。
