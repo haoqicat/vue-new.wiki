@@ -1,6 +1,6 @@
 # 使用 vue-router 
 
-参考[vue-router](https://router.vuejs.org/zh-cn/) 官方文档来做即可。
+添加[vue-router](https://router.vuejs.org/zh-cn/)。
 
 ### 安装
 
@@ -38,7 +38,7 @@ export default new Router({
 
 Vue.use 加载 Router 中间件。
 
-下面 export 路由配置。每一条路由还是两部分组成，一部分是用户输入的路由是什么，用 path 指定，另一部分就是用户如果输入了这个路由，程序该去执行那个组件，这个由 component 属性指定。
+下面 export 路由配置。每一条路由还是两部分组成，一部分是用户输入的路径是什么，用 path 指定，另一部分就是用户如果输入了这个路径，程序该去执行哪个组件，这个由 component 属性指定。
 
 components/Home.vue
 
@@ -110,6 +110,6 @@ Home.vue
 </template>
 ```
 
-Home 组件中，添加 router-link 进来 to 属性中，写链接路径。
+Home 组件中，添加 router-link 进来， to 属性中，写链接路径。
 
 浏览器中，点一下 Post 链接，发现可以实现无刷新跳转。

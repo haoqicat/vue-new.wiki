@@ -44,6 +44,8 @@ json-server --watch db.json -p 3008
 npm i axios
 ```
 
+先来安装 axios 。
+
 App.vue
 
 ```js
@@ -82,11 +84,13 @@ const actions = {
 }
 ```
 
-modules/comments.js 文件中，导入 axios 。来实现一个名为 loadComments 的 action 。把 API 链接存放到 uri 常量中，使用 axios 发 get 请求到 API ，返回的数据 res.data 中就可以拿到评论对象了。
+modules/comments.js 文件中，导入 axios 。来实现一个名为 loadComments 的 action 。
+
+把 API 链接存放到 uri 常量中，使用 axios 发 get 请求到 API ，返回的数据 res.data 中就可以拿到评论数组了。
 
 但是 action 自己是不被允许修改 state 的，所以 commit 也就是执行一个同名的 mutation ，把 comments 发送给 mutation 。
 
-到 mutations 对象中来新建一个 mutation 叫做 loadComments 。里面的任务很简介，就是用网络请求得到的 comments 数组，填充 state.all 。
+到 mutations 对象中来新建一个 mutation 叫做 loadComments 。里面的任务就是用网络请求得到的 comments 数组，填充 state.all 。
 
 state.all 本来的数据就可以删除了，保留 all 为空数组。
 

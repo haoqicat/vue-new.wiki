@@ -2,7 +2,6 @@
 
 在 [vuex 官网](https://vuex.vuejs.org/zh-cn/) 可以看到 vuex 的五大概念，只有一个还没有讲，那就是 getter 。
 
-
 ### 显示评论数
 
 PostBody.vue
@@ -41,7 +40,9 @@ export default {
 }
 ```
 
-到 comment 模块中，添加 getters 对象，其中每一个成员函数就是一个 getter 。这里来添加 getComments 。参数是当前状态值，返回值是一个函数，参数是 id ，里面是根据 post id 筛选评论的逻辑。
+到 comment 模块中，添加 getters 对象，其中每一个成员函数就是一个 getter 。这里来添加 getComments ，参数是当前状态值。
+
+返回值是一个函数，参数是 id ，里面是根据 post id 筛选评论的逻辑。
 
 导出 getters 。
 

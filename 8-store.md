@@ -31,7 +31,6 @@ export default new Vuex.Store({
 
 store/modules/comment.js
 
-
 ```js
 const state = {
   all: [

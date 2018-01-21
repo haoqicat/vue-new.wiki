@@ -32,6 +32,8 @@
 rm -rf components assets
 ```
 
+浏览器中，可以看到 HelloWorld 字符串。
+
 ### 导入组件
 
 下面来把 HelloWorld 字符串，独立抽出成一个组件来使用。
@@ -148,7 +150,6 @@ Post.vue 中，使用两个组件 PostBody 和 CommentBox ，下面 script 标�
 
 创建 PostBody.vue，里面写一个字符串。
 
-
 [CommentBox.vue](https://github.com/haoqicat/vuex-hello-v2/commit/ad92fc35c427dce6bce3e78130b1495e2a2692ee#diff-973b8a21f7787152d40923e7df42e001)
 
 ```js
@@ -198,13 +199,12 @@ Post.vue 中，使用两个组件 PostBody 和 CommentBox ，下面 script 标�
 </style>
 ```
 
-
 那么全局的 css 写到哪里呢？参考 [官方的 vue-hackernews](https://github.com/vuejs/vue-hackernews-2.0/blob/master/src/App.vue)，写到 App.vue 文件中。
 
 
 ### 完善样式
 
-Post.js
+Post.vue
 
 ```js
 <template>
@@ -243,11 +243,11 @@ style 标签中写样式。
 
 post 设置为 display flex 同时内容垂直排列。高度沾满整个可见区域。
 
-upper 设置 display: flex ，是为了防止 margin 重叠等各种问题，暂时没作用。最小高度40vh ，在给一个蓝色作为背景。
+upper 设置 display: flex ，是为了防止 margin 重叠等各种问题，暂时没作用。最小高度40vh ，给一个蓝色作为背景。
 
 bottom 这个大块的作用也是提供背景色，flex-grow: 1 ，保证了，它能占据页面上 upper 剩下的所有高度。
 
-CommentBox.js
+CommentBox.vue
 
 ```html
 <template>
@@ -266,10 +266,11 @@ CommentBox.js
   }
 </style>
 ```
-CommentBox.js 中，添加 class 名为 comment-box 的 div ，下面，在 script 标签内，选中这个 class 名。背景色设置成摆设，宽度400，最小高度30vh ，居中，给一个好看的阴影效果。
+
+CommentBox 中，添加 class 名为 comment-box 的 div ，下面，在 script 标签内，选中这个 class 名。背景色设置成白色，宽度400，最小高度30vh ，居中，给一个好看的阴影效果。
 
 
-PostBody.js
+PostBody.vue
 
 ```js
 <template>
@@ -290,3 +291,5 @@ PostBody.js
 ```
 
 和 CommentBox 中完全一样的思路，也做出一个大白纸片的效果。
+
+浏览器中，看上去不错。

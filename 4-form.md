@@ -4,7 +4,7 @@
 
  ### 事件处理
 
-可以参考官方事件处理的文档：https://cn.vuejs.org/v2/guide/events.html
+可以参考[官方事件处理的文档](https://cn.vuejs.org/v2/guide/events.html)。
 
 CommentBox.vue
 
@@ -30,10 +30,9 @@ CommentBox.vue
 
 ### 获取表单中填写的内容
 
- 主要参考表单文档 https://cn.vuejs.org/v2/guide/forms.html 采用 v-model 的形式来获取。
+参考[表单文档](https://cn.vuejs.org/v2/guide/forms.html) 采用 v-model 的形式来获取表单中用户填写的内容。
 
 先来看看 v-model 怎么使用。
-
 
 CommentBox.vue
 
@@ -75,7 +74,7 @@ v- 的作用是提示编译环境这不是一个 html 的原生属性，而是�
 
 ### 修改评论数组
 
-跟 react 有明显区别的是 vue 组件的数据是运行直接修改的，所以要提交评论，就直接修改评论数组即可。
+跟 react 有明显区别的是 vue 组件的数据是允许直接修改的，所以要提交评论，就直接修改评论数组即可。
 
 CommentBox.vue
 
@@ -112,7 +111,7 @@ Comment.vue
 
 ### 美化一下样式
 
-先来控制一下表单的布局
+先来控制一下表单的布局。
 
 CommentBox.vue
 
@@ -146,7 +145,7 @@ CommentBox.vue
 
 首先把 input 和 button 都包裹到一个 div 中，class 名为 comment-form 。
 
-到 comment-form 紧贴 comment-box 的边缘不好看，所以给 comment-box 加20像素的 padding 。
+comment-form 紧贴 comment-box 的边缘不好看，所以给 comment-box 加20像素的 padding 。
 
 comment-form 内部，想要达成一个 button 顶到最右侧，input 占据所有剩余空间的效果，所以使用 flexbox 技巧，让 input 的 flex-grow 等于1即可。
 

@@ -19,7 +19,7 @@ export default {
 }
 ```
 
-定义 mutations 对象，里面的每一个成员函数就是一个 mutation ，这里来添加 addComment ，第一个参数是初始状态值 state ，首次执行时也就是上面我们定义的 state 对象。第二个参数是载荷数据，这里期待一个 comment 对象，muation 中的语句就是对初始状态值的修改操作，这里通过 push 把 comment 对象添加到了 state.all 中。对于学习过 redux 的朋友，需要注意的是这里不需要考虑不可变性。
+定义 mutations 对象，里面的每一个成员函数就是一个 mutation ，这里来添加 addComment ，第一个参数是初始状态值 state ，首次执行时也就是上面我们定义的 state 对象。第二个参数是载荷数据，这里期待一个 comment 对象，muation 中的语句就是对初始状态值的修改操作，这里通过 push 把 comment 对象添加到了 state.all 中。对于学习过 redux 的朋友，需要注意的是这里不需要考虑不变性。
 
 ### 呼叫 mutations
 

@@ -2,7 +2,6 @@
 
 本节来实现发布评论到服务器的功能。
 
-
 ### 提交评论到服务器
 
 modules/comment.js
@@ -44,7 +43,6 @@ store/modules/comment.js
 
 ```js
   addComment({ commit }, { comment } ) {
-    console.log('I am a action', comment)
     const uri = 'http://localhost:3008/comments'
     axios.post(uri, comment).then(res => {
       const comment = res.data
@@ -53,6 +51,6 @@ store/modules/comment.js
   }
 ```
 
-这样，comment 中就只有 body 对象了，直接发送给服务器即可。comment 对象本身没有 id 所以也不能直接发送给 mutation ，所以把 commit 移动到 then 内部，也就是把服务器端返回的包含 id 的 comment 发送给 mutation 。
+这样，comment 中就只有 body 对象了，直接发送给服务器即可。comment 对象本身没有 id 也不能直接发送给 mutation ，所以把 commit 移动到 then 内部，也就是把服务器端返回的包含 id 的 comment 发送给 mutation 。
 
 浏览器中，试一下，发评论功能工作正常了。

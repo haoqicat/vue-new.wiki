@@ -28,7 +28,7 @@ export default {
 }
 ```
 
-跟 mutations 的格式类似，来添加 actions 对象，里面添加一个 action 函数 addComment ，参数中都使用了结构赋值的形式，第一个参数可以拿到 commit 方法，第二个参数能拿到负载数据 comment 。
+跟 mutations 的格式类似，来添加 actions 对象，里面添加一个 action 函数 addComment ，参数都使用解构赋值的形式，第一个参数可以拿到 commit 方法，第二个参数能拿到负载数据 comment 。
 
 执行 `commit` 触发 `addComment` 这个 mutation ，同时把 comment 对象作为第二个参数传递过去。
 
